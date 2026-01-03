@@ -1,6 +1,7 @@
 import requests
 import json
 
+# POKEMON API
 user_input = input("Enter POKEMON name: ")
 get_url = f"https://pokeapi.co/api/v2/pokemon/{user_input}"
 response = requests.get(get_url)
